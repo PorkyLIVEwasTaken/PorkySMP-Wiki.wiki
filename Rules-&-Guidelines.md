@@ -1,7 +1,7 @@
 The PorkySMP V has some rules and guidelines to keep the server enjoyable for everyone playing on it.
 > [!IMPORTANT]
 > There are two separate types of rules:
-> * **Rules:** All rules are exactly that: **rules**. They are not guidelines and may not be broken under any circumstance.
+> * **Rules:** All rules are exactly that: **rules**. They are **not** guidelines and may **not** be broken under **any** circumstance.
 > * **Guidelines:** Guidelines may be ignored under **exceptional** circumstances. These exceptional circumstances must be justified by an exhaustive explanation as to why the guideline has been ignored and why not ignoring it will interfere with the overall quality of the creation.
 
 # Rules
