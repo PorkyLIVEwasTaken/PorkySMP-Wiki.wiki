@@ -16,7 +16,7 @@ Next up are the courthouses. These are the extrusions on either side of Spawn be
 Leaving spawn is as easy as just walking or using a boat to leave, but alternatively, you can use **/tpr** to teleport to a random location in the world.
 
 # Tickets
-If you have any suggestions, encounter any issues, or need staff for any other reason, you can use **/ticket** to create a ticket. You can give context to your situation in your ticket and even assign it a priority **(Critical )**for very important and **(Very Low)** for "take your time". Once a ticket has been submitted staff will look into your ticket and help you accordingly.
+If you have any suggestions, encounter any issues, or need staff for any other reason, you can use **/ticket** to create a ticket. You can give context to your situation in your ticket and even assign it a priority **(Critical)** for very important and **(Very Low)** for "take your time". Once a ticket has been submitted staff will look into your ticket and help you accordingly.
 
 # Countries
 As a wild Player, you are automatically seen as hostile by every country, meaning that you might be imprisoned or killed without justification. Fortunately, there are ways to prevent this from happening. The two most important ways are to either join or create a country.
