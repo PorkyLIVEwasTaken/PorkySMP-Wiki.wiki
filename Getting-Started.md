@@ -29,4 +29,4 @@ You can create your own country by submitting a ticket to the staff. To create a
 > [!IMPORTANT]
 > To create a country, you need to fulfill the following conditions:
 > * You have a playtime of at least 20 hours;
-> * You have a flag design ready that is 82x52 pixels and follows the [rules on the wiki](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki>).
+> * You have a flag design ready that is 82x52 pixels and follows the [rules on the wiki](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>).
