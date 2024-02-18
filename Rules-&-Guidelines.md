@@ -16,21 +16,18 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
   - Ideally, we want the server environment to be friendly and welcoming! Therefore, any attempts to normalize negativity will be punished accordingly.
     Everyone is equal. Harassment with malicious intent will not be tolerated.
     A helpful hand is always okay but do not try to handle staff-related situations yourself!
-
-### No raiding, witch-hunting, discrimination, or excessive trolling.
-Loopholes around this rule, such as "nibba", etc.; are also not allowed. Other terms/memes to attack groups are not permitted here as well.
-For raids, we will report any accounts involved directly to Discord. For witch hunting, all associated members involved will be banned from this server with the possibility of being banned from neighboring servers.
-Racism, homophobia, and bigotry fall within discrimination and are not allowed in any content posted.
-
-### NSFW/NSFL content is not allowed here (porn, gore, etc.).
-This server does not need an 18+ channel for the sake of having one.
-If you have any questions regarding whether a link or piece of artwork is allowed or not, please consult a moderator beforehand.
-
-### No spamming or advertising.
-For spam, this includes ALL spam. (Text spam, Soundboard spam, Mic spam, etc.)
-No advertising other servers on this server.
-
-### Please use channels correctly and keep things English.
+- No raiding, witch-hunting, discrimination, or excessive trolling.
+  - Loopholes around this rule, such as "nibba", etc.; are also not allowed. Other terms/memes to attack groups are not permitted here as well.
+    For raids, we will report any accounts involved directly to Discord. For witch hunting, all associated members involved will be banned from this 
+    server with the possibility of being banned from neighboring servers.
+  - Racism, homophobia, and bigotry fall within discrimination and are not allowed in any content posted.
+- NSFW/NSFL content is not allowed here (porn, gore, etc.).
+  - This server does not need an 18+ channel for the sake of having one.
+    If you have any questions regarding whether a link or piece of artwork is allowed or not, please consult a moderator beforehand.
+- No spamming or advertising.
+  - For spam, this includes ALL spam. (Text spam, Soundboard spam, Mic spam, etc.)
+  - No advertising other servers on this server.
+- Please use channels correctly and keep things English.
 
 ## Discord
-### Follow Discords [Guidelines](https://discord.com/guidelines) & [Terms of Service](https://discord.com/guidelines)
+- Follow Discords [Guidelines](https://discord.com/guidelines) & [Terms of Service](https://discord.com/guidelines)
