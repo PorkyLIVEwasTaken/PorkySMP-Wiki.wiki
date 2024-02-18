@@ -1,5 +1,5 @@
 > [!NOTE]
-> This page is a stud and will be updated with more information in the future.
+> This page is incomplete and will be updated with more information in the future.
 
 The PorkySMP V has some rules and guidelines to keep the server enjoyable for everyone playing on it.
 > [!IMPORTANT]
