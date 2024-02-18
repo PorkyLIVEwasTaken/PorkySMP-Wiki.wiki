@@ -29,6 +29,10 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
   - No advertising other servers on this server.
 - Please use channels correctly and keep things English.
 
-# Discord
+# Discord Server Only
 ## Rules
 - Follow Discords [Guidelines](https://discord.com/guidelines) & [Terms of Service](https://discord.com/guidelines)
+
+# Minecraft Server Only
+## Rules
+- Follow Minecrafts [Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) & [EULA](https://www.minecraft.net/en-us/terms/nintendo-switch)
