@@ -1,3 +1,5 @@
+> [!NOTE]
+> This page is a stud and will be updated with more information in the future.
 Welcome to the PorkySMP Wiki!
 
 # Table of contents:
