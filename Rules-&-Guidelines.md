@@ -4,7 +4,7 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
 > * **Rules:** All rules are exactly that: **rules**. They are **not** guidelines and may **not** be broken under **any** circumstance.
 > * **Guidelines:** Guidelines may be ignored under **exceptional** circumstances. These exceptional circumstances must be justified by an exhaustive explanation as to why the guideline has been ignored and why not ignoring it will interfere with the overall quality of the creation.
 
-> * **THE RULES ARE SUBJECT TO CHANGE AT ANY TIME WITH OR WITHOUT NOTICE. TO ENSURE THAT YOU ARE IN COMPLIANCE PLEASE CHECK THIS WIKI FREQUENTLY.**
+> * THE RULES ARE SUBJECT TO CHANGE AT ANY TIME WITH OR WITHOUT NOTICE. TO ENSURE THAT YOU ARE IN COMPLIANCE PLEASE CHECK THIS WIKI FREQUENTLY.
 
 # Rules
 ## Discord & Minecraft Servers
