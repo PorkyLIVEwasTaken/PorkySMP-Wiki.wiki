@@ -59,3 +59,8 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
 - You may only take 1 inventory per player while raiding during war.
 - No dropping items out of containers during raiding during war.
 - You may not explode other players chests during war.
+### Country Flags
+- Your flag needs to be 82x52 pixels large.
+- Your flag needs to be in .png format. Staff can help you with converting the file to .png if necessary.
+- Your flag may not be NSFW or NSFL.
+- Your flag may not be an existing flag i.e. you cannot make a 1:1 replica of the U.S. Flag.
