@@ -36,3 +36,26 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
 # Minecraft Server Only
 ## Rules
 - Follow Minecrafts [Usage Guidelines](https://www.minecraft.net/en-us/usage-guidelines) & [EULA](https://www.minecraft.net/en-us/terms/nintendo-switch)
+### Gameplay
+- No griefing, stealing, or looting properties.
+  - This rule is altered during war.
+- No NSFW in chat. entity or item names, or signs, builds and references.
+- No hostile actions towards players. 
+  - PvP is allowed on the server
+- No manipulation of other players.
+- No use of server exploits 
+  - Glitching onto the Nether Roof is also not allowed
+- No cheating in events or within normal gameplay.
+  - This includes using a hacked client to gain an advantage and X-Ray resource packs.
+- No Spawn Camping
+### Staff
+- No impatient demands of staff and services currently working.
+- No rudeness to staff.
+- No (intentionally) following staff around - please let us do our work in peace.
+- Follow all directions given by a Staff Member.
+- If you want to discuss something further, contact Staff on Discord.
+### During War
+- No trapping people inside your base by placing blocks during a raid.
+- You may only take 1 inventory per player while raiding during war.
+- No dropping items out of containers during raiding during war.
+- You may not explode other players chests during war.
