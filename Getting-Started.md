@@ -1,5 +1,6 @@
 > [!NOTE]
 > This page is a stud and will be updated with more information in the future.
+
 When you spawn in, it is worth it to check out the different venue's at spawn, as they can provide you with a lot of information. 
 For your first 20 hours, you will be considered new and cannot break or build blocks in anyone's claims unless you are invited to a country. You can however build and break in the wilderness and maybe even prepare to start your own country after the 20-hour timer has been depleted. 
 To get you started, you spawn in with some food and basic tools.
