@@ -10,8 +10,8 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
 > [!WARNING]
 > THE RULES ARE SUBJECT TO CHANGE AT ANY TIME WITH OR WITHOUT NOTICE. TO ENSURE THAT YOU ARE IN COMPLIANCE PLEASE CHECK THIS WIKI FREQUENTLY.
 
-# Rules
-## Discord & Minecraft Servers
+# Discord & Minecraft Servers
+## Rules
 - Keep things positive and be respectful to all members.
   - Ideally, we want the server environment to be friendly and welcoming! Therefore, any attempts to normalize negativity will be punished accordingly.
     Everyone is equal. Harassment with malicious intent will not be tolerated.
@@ -29,5 +29,6 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
   - No advertising other servers on this server.
 - Please use channels correctly and keep things English.
 
-## Discord
+# Discord
+## Rules
 - Follow Discords [Guidelines](https://discord.com/guidelines) & [Terms of Service](https://discord.com/guidelines)
