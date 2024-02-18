@@ -12,10 +12,10 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
 
 # Rules
 ## Discord & Minecraft Servers
-### Keep things positive and be respectful to all members.
-Ideally, we want the server environment to be friendly and welcoming! Therefore, any attempts to normalize negativity will be punished accordingly.
-Everyone is equal. Harassment with malicious intent will not be tolerated.
-A helpful hand is always okay but do not try to handle staff-related situations yourself!
+- Keep things positive and be respectful to all members.
+  - Ideally, we want the server environment to be friendly and welcoming! Therefore, any attempts to normalize negativity will be punished accordingly.
+    Everyone is equal. Harassment with malicious intent will not be tolerated.
+    A helpful hand is always okay but do not try to handle staff-related situations yourself!
 
 ### No raiding, witch-hunting, discrimination, or excessive trolling.
 Loopholes around this rule, such as "nibba", etc.; are also not allowed. Other terms/memes to attack groups are not permitted here as well.
