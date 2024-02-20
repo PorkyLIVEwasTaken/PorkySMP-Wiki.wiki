@@ -8,4 +8,5 @@ Countries are a formal way of creating teams with your friends and can be used t
 
 Countries also have their home area and colonial areas marked on the PorkySMP Dynmap, and all members of a country have the corresponding flag in front of their usernames.
 
-The friendly fire between country members and any allied countries is ON.
+> [!NOTE]
+> The friendly fire between country members and any allied countries is ON.
