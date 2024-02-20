@@ -31,7 +31,7 @@ As a wild Player, you are automatically seen as hostile by every country, meanin
 Joining a country is as easy as approaching the leader of a country or anyone with a connection to the leader and having them make a ticket to add you. Once you are part of a country the flag of your country will appear in front of your name and you are no longer a wild Player.
 
 ## Creating a country
-More information is available on the [https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Countries](Countries) page.
+> More information is available here: [https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Countries](Countries)
 
 You can create your own country by submitting a ticket to the staff. To create a country you must have been online on the server for over 20 hours and have a flag design ready. The dimensions are **82x52 pixels** and should follow the [rules on the wiki](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>). Once your country has been created you can make tickets to invite people and claim land. This will put you onto the world's political stage and put a lot of responsibility on your shoulders, like making sure your members behave themselves and don't provoke any unwanted negative diplomacy or make sure to win in said negative diplomatic confrontations.
 > [!IMPORTANT]
