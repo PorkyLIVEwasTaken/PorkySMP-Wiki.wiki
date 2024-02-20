@@ -37,7 +37,10 @@ You can create your own country by submitting a ticket to the staff. To create a
 > To create a country, you need to fulfill the following conditions:
 > * You have a playtime of at least 20 hours;
 > * You have a country name that follows the server's [Rules and Guidelines](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>);
-> * You have a flag design ready that has a size of 82x52 pixels and follows the server's Rules and Guidelines;
+> * You have a flag design ready that: 
+>   * Has a size of 82x52 pixels;
+>   * Is in .png format;
+>   * Follows the server's Rules and Guidelines;
 > * You have a base (and area around said base) that is not situated in any other country;
 
 > [!TIP]
