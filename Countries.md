@@ -39,7 +39,6 @@ You can create your own country by submitting a ticket to the staff. To create a
 > * You have a country name that follows the server's [Rules and Guidelines](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>);
 > * You have a flag design ready that has a size of 82x52 pixels and follows the server's Rules and Guidelines;
 > * You have a base (and area around said base) that is not situated in any other country;
-> * Your country consists of at least 2 players upon creation.
 
 > [!TIP]
 > A tool you can use to easily make a flag can be found here: https://tennessine.co.uk/flags/
