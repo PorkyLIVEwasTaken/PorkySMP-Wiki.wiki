@@ -32,6 +32,7 @@ Joining a country is as easy as approaching the leader of a country or anyone wi
 
 ## Creating a country
 > More information is available on the [https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Countries](Countries) page.
+
 You can create your own country by submitting a ticket to the staff. To create a country you must have been online on the server for over 20 hours and have a flag design ready. The dimensions are **82x52 pixels** and should follow the [rules on the wiki](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>). Once your country has been created you can make tickets to invite people and claim land. This will put you onto the world's political stage and put a lot of responsibility on your shoulders, like making sure your members behave themselves and don't provoke any unwanted negative diplomacy or make sure to win in said negative diplomatic confrontations.
 > [!IMPORTANT]
 > To create a country, you need to fulfill the following conditions:
