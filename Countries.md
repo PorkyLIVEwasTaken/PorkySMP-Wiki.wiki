@@ -8,6 +8,8 @@ Countries are a formal way of creating teams with your friends and can be used t
 
 Countries also have their home area and colonial areas marked on the PorkySMP Dynmap, and all members of a country have the corresponding flag in front of their usernames.
 
+Even though Spawn is marked on the Dynmap, it is not considered a country and cannot be conquered by any means under any circumstances.
+
 > [!NOTE]
 > The friendly fire between country members, and between you and any allied countries is ON.
 
@@ -43,3 +45,26 @@ You can create your own country by submitting a ticket to the staff. To create a
 > A tool you can use to easily make a flag can be found here: https://tennessine.co.uk/flags/
 
 Once your country has been created you can make tickets to invite people and claim land. This will put you onto the world's political stage and put a lot of responsibility on your shoulders, like making sure your members behave themselves and don't provoke any unwanted negative diplomacy or make sure to win in said negative diplomatic confrontations.
+
+# Capitals
+The main Base of Operations of your country is called your Capital. The Capital of a country is the most important part of your country to defend. If you lose control over your Capital, you automatically lose any 1-to-1 war you are fighting.
+
+The Capital of a country is marked on the Dynmap with a temple symbol. Capitals cannot be outside of a country.
+
+Wherever the Capital is placed, that area on the Dynmap will be regarded as the Home Area.
+
+# Home Areas and Colony Areas
+Home Areas are areas marked on the Dynmap, which have a Capital inside of them, while Colony Areas are any claimed areas that do not hold a Capital. This means that every country has exactly **one** Home Area.
+
+Colony Areas cannot be connected to the Home Area. A country can have as many Colony Areas as it has Members.
+
+# Claiming Land
+Countries can claim land by placing visibly distinct pillars where the corners of the claim should be. There is no limit to the amount of corners, however, the suggested claim can be rejected by Staff if it is considered too big, or if it is considered Map Art.
+
+> [!NOTE]
+> Countries can never claim land in the Nether or the End.
+
+# Overlapping Claims
+If claimed land overlaps with another, then both countries have control over it, and therefore, both countries are allowed to build on this land. Of course, this can create a lot of tension between two countries, and can easily lead to war.
+
+If two claims overlap, both countries gain a valid reason to go to war with each other.
