@@ -44,7 +44,6 @@ The PorkySMP V has some rules and guidelines to keep the server enjoyable for ev
   - PvP is allowed on the server
 - No manipulation of other players.
 - No use of server exploits 
-  - Glitching onto the Nether Roof is also not allowed
 - No cheating in events or within normal gameplay.
   - This includes using a hacked client to gain an advantage and X-Ray resource packs.
 - No Spawn Camping
