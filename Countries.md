@@ -73,10 +73,10 @@ Colony Areas cannot be connected to the Home Area. A country can have as many Co
 # Claiming Land
 Countries can claim land by placing visibly distinct pillars where the corners of the claim should be. There is no limit to the amount of corners, however, the suggested claim can be rejected by Staff if it is considered too big, or if it is considered Map Art.
 
-> [!NOTE]
+> [!IMPORTANT]
 > Countries can never claim land in the Nether or the End.
 
-# Overlapping Claims
+## Overlapping Claims
 If claimed land overlaps with another, then both countries have control over it, and therefore, both countries are allowed to build on this land. Of course, this can create a lot of tension between two countries, and can easily lead to war.
 
 If two claims overlap, both countries gain a valid reason to go to war with each other.
