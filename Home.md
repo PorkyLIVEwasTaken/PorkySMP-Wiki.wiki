@@ -23,18 +23,3 @@ Leaving spawn is as easy as just walking or using a boat to leave, but alternati
 
 # Tickets
 If you have any suggestions, encounter any issues, or need staff for any other reason, you can use **/ticket** to create a ticket. You can give context to your situation in your ticket and even assign it a priority **(Critical)** for very important and **(Very Low)** for "take your time". Please prioritize your tickets correctly as this saves a lot of trouble for all parties involved. Once a ticket has been submitted staff will look into your ticket and help you accordingly.
-
-# Countries
-As a wild Player, you are automatically seen as hostile by every country, meaning that you might be imprisoned or killed without justification. Fortunately, there are ways to prevent this from happening. The two most important ways are to either join or create a country.
-
-## Joining a country
-Joining a country is as easy as approaching the leader of a country or anyone with a connection to the leader and having them make a ticket to add you. Once you are part of a country the flag of your country will appear in front of your name and you are no longer a wild Player.
-
-## Creating a country
-> More information is available on the [Countries](https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Countries) page.
-
-You can create your own country by submitting a ticket to the staff. To create a country you must have been online on the server for over 20 hours and have a flag design ready. The dimensions are **82x52 pixels** and should follow the [rules on the wiki](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>). Once your country has been created you can make tickets to invite people and claim land. This will put you onto the world's political stage and put a lot of responsibility on your shoulders, like making sure your members behave themselves and don't provoke any unwanted negative diplomacy or make sure to win in said negative diplomatic confrontations.
-> [!IMPORTANT]
-> To create a country, you need to fulfill the following conditions:
-> * You have a playtime of at least 20 hours;
-> * You have a flag design ready that is 82x52 pixels and follows the [rules on the wiki](<https://github.com/PorkyLIVEwasTaken/PorkySMP-Wiki/wiki/Rules-&-Guidelines>).
