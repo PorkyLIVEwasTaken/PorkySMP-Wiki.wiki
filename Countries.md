@@ -8,7 +8,7 @@ Countries are a formal way of creating teams with your friends and can be used t
 
 Countries also have their home area and colonial areas marked on the PorkySMP Dynmap, and all members of a country have the corresponding flag in front of their usernames.
 
-Even though Spawn is marked on the Dynmap, it is not considered a country and cannot be conquered by any means under any circumstances.
+Even though both Spawn and the World Assembly is marked on the Dynmap, it is not considered a country and cannot be conquered by any means under any circumstances.
 
 > [!NOTE]
 > The friendly fire between country members, and between you and any allied countries is ON.
