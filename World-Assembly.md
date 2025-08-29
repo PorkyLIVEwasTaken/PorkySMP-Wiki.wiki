@@ -1,0 +1,1 @@
+The World Assembly is a place where World Assembly Delegates (WA Delegates) come together to discuss foreign affairs, but also to vote on resolutions about a wide variety of things.
